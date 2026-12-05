@@ -22,17 +22,18 @@ textarea{width:100%;min-height:90px;background:var(--bg);color:var(--t);border:1
 </style></head><body>
 <script>
 /* ===== EDIT DAILY: date, tasks, notifications ===== */
-const DAY="Friday, December 4, 2026", KEY="pc-2026-12-04";
+const DAY="Saturday, December 5, 2026", KEY="pc-2026-12-05";
 const TASKS=[
-"Check your calendar and note every appointment today so it gets a notification and reminder: Bernard Cooper 9:00 AM, Dorothy Vineyard 11:00 AM, Jason Senn 12:00 PM (mortgage protection), William Ramsey 2:00 PM, and Ricky Odom 2:00 PM. Also Issue Paid Huddle 9:00 AM and Policy follow-up 1:30 PM.",
+"Check your calendar and note every appointment today so it gets a notification and reminder: no client appointments today, just the Issue Paid Huddle at 9:00 AM.",
 "THE MOST IMPORTANT THING TODAY: check every single account's status and find any action items. Goal: every account issued paid. 20 accounts need action below.",
-"Ethos debt: your Ethos account is locked over a $437.49 chargeback rolled up December 2; email agents@getethos.com to pay or set up a plan before about December 18.",
+"Ethos debt: your Ethos account is locked over a $437.49 chargeback; email agents@getethos.com to pay or set up a plan before about December 18.",
+"Barbara Green (Ethos/TruStage): her first payment failed again; call her and fix it before December 7.",
+"Debra Franklin (Ethos/Banner): her policy is ready to issue once her first premium is paid; confirm the payment went through.",
 "Larry Pinette (Foresters): Foresters closed his case December 2; get the signed Life Amendment back so they reopen it.",
-"Mike Dunn (Foresters): Foresters still needs his signed Life Amendment; get it signed and returned today.",
-"Debra Franklin (Ethos/Banner): her policy issues today once her first premium is paid; confirm the payment goes through.",
-"Barbara Green (Ethos/TruStage): her first payment failed again for insufficient funds; call her and fix it before December 7.",
-"Cara Mullins (Ethos/Ameritas): Ethos sent a final cancellation notice; call her and get a payment in before December 28.",
+"Mike Dunn (Foresters): Foresters still needs his signed Life Amendment; get it signed and returned.",
+"Cara Mullins (Ethos/Ameritas): Ethos sent a final cancellation notice; get a payment in before December 28.",
 "Michael Lingo (Kansas City Life): his Signature Term Express 10 app was signed December 2; confirm it submitted and track underwriting.",
+"Frank Smith (Ethos/TruStage): his payment is still pending; call him and get it done before the app expires.",
 "Krissa Keith (Ethos/TruStage): check the portal and confirm her first payment posted.",
 "Trinity Lawrence (Ethos): check whether the EHR and APS have arrived.",
 "Winston Samuels (Ethos/TruStage): call him and get his payment completed.",
@@ -45,17 +46,15 @@ const TASKS=[
 "Billy Reynolds (Ethos/TruStage): call him and walk him through his first payment.",
 "Armando Ortiz (Ethos/TruStage): his policy issued November 25; confirm his first premium was paid.",
 "Marcy Terry (Corebridge GIWL): confirm Mandy submitted her application.",
-"Frank Smith (Ethos/TruStage): Ethos says his payment is still pending; call him and get it done before the app expires.",
 "Track your metrics and key indicators: log today's dials, contacts, appointments, apps, and issued paid, and check your Meta campaign results and ad spend.",
-"Call the new Meta leads, newest first: Cynthia Martin Anderson, Rick Rudd, Amanda Harris, then Sherry Garcia, Gayle Patin, Valerie Boothe and others you haven't reached.",
-"Your policy draft email to Melanie Jernigan bounced twice; get the right email and resend it.",
-"Add Bland credit so Ashlie can start calling the Meta leads waiting on her list.",
-"Check the Navy Federal credit alert that says an account was reported delinquent."
+"Call the 9 Meta leads that came in since yesterday morning, newest first: Susana Solorio, Rich White, Reyna Smith, then the rest.",
+"Check the Navy Federal credit alerts: your collections balance went up on your TransUnion file.",
+"Weekend: connect with God this morning, get your workout in at 12:30, and read 30 minutes tonight."
 ];
 /* MY DAY: [start "HH:MM" 24h, end, title] — America/Denver, from Google Calendar */
-const CAL_DATE="2026-12-04";
-const CALENDAR=[["06:30","06:50","Connect with God"],["06:50","07:00","Silence + plan most important task"],["07:00","08:00","Workout"],["08:30","08:40","PNCL morning production kickoff"],["09:00","09:15","Issue Paid Huddle"],["09:00","09:30","Bernard Cooper — Insurance consultation"],["11:00","11:30","Dorothy Vineyard — Insurance consultation"],["12:00","12:30","Jason Senn — mortgage protection insurance"],["12:30","13:30","Lunch"],["13:30","14:30","Policy follow-up"],["14:00","14:30","William Ramsey — Insurance consultation"],["14:00","14:30","Ricky Odom — Insurance consultation"],["21:30","22:00","Read 30 min"],["22:00","22:10","Daily Excellence Scorecard + gratitude"],["22:10","22:30","Wind down / lights out 10:30"]];
-const NOTES=["Priority #1: get every account to issued paid.","Ethos locked your account over a $437.49 chargeback; settle it within 15 days of their December 3 notice.","Debra Franklin's policy issues today once her first premium is paid; Barbara Green's payment fix is due by December 7."];
+const CAL_DATE="2026-12-05";
+const CALENDAR=[["06:30","06:50","Connect with God"],["06:50","07:00","Silence + plan most important task"],["09:00","09:15","Issue Paid Huddle"],["12:30","13:30","Workout"],["21:30","22:00","Read 30 min"],["22:00","22:10","Daily Excellence Scorecard + gratitude"],["22:10","22:30","Wind down / lights out 10:30"]];
+const NOTES=["Priority #1: get every account to issued paid.","Barbara Green's payment fix is due by December 7.","Ethos locked your account over a $437.49 chargeback; settle it within 15 days of their December 3 notice."];
 const LINKS=[["Foresters","https://www.foresters.com/"],["Mutual of Omaha (SPA)","https://producer.mutualofomaha.com/"],["Transamerica","https://secure.transamerica.com"],["Ethos","https://agents.ethoslife.com/"],["Kansas City Life","https://www.kclife.com/"],["Lead Supply","https://app.gohighlevel.com"],["Google Calendar","https://calendar.google.com"]];
 /* ===== end edit block ===== */
 </script>
