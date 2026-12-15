@@ -22,22 +22,22 @@ textarea{width:100%;min-height:90px;background:var(--bg);color:var(--t);border:1
 </style></head><body>
 <script>
 /* ===== EDIT DAILY: date, tasks, notifications ===== */
-const DAY="Monday, December 14, 2026", KEY="pc-2026-12-14";
+const DAY="Tuesday, December 15, 2026", KEY="pc-2026-12-15";
 const TASKS=[
-"Check your calendar and note every appointment today so it gets a notification and reminder: Brian Luebbers at 9:30 AM, Andres Vargas at 10:00 AM, LuMari Harshaw at 12:00 PM, and Timothy Rooker at 2:30 PM (all mortgage protection), plus the 8:30 AM kickoff and 9:00 AM Issue Paid Huddle.",
+"Check your calendar and note every appointment today so it gets a notification and reminder: no client appointments are booked today, just the 8:30 AM kickoff, 9:00 AM Issue Paid Huddle, and 1:30 PM policy follow-up.",
 "THE MOST IMPORTANT THING TODAY: check every single account's status and find any action items. Goal: every account issued paid. 23 accounts need action below.",
 "Barbara Green (Ethos/TruStage): Ethos says her policy lapsed December 10 because the first premium was never paid; call her and get it paid so it can be reinstated.",
 "Larry Pinette (Foresters): Foresters closed his case December 2; get the signed Life Amendment back so they reopen it.",
 "Mike Dunn (Foresters): Foresters closed his case December 8 for missing requirements; get his signed Life Amendment in so they reopen it.",
-"Wendy Tomlinson (Corebridge GIWL): her first bank draft came back not authorized; have her authorize it with her bank or send a recurring credit card form with a new effective date.",
+"Wendy Tomlinson (Corebridge GIWL): Corebridge sent a second notice December 14 asking you to verify her date of birth and address within 20 days, and her first draft still needs fixing; respond to SIGITeam and get the draft authorized.",
 "Lee Leal (Transamerica): call him and correct the surgery answer on his application.",
 "Vance King: you closed him December 8; confirm which carrier you wrote him with and get his signature link sent.",
 "Kyna (Mutual of Omaha): use the identity verification photos Mandy emailed you to finish her case.",
 "Ethos debt: your Ethos account is locked over a $437.49 chargeback; email agents@getethos.com to pay or set up a plan before about December 18.",
 "Cara Mullins (Ethos/Ameritas): Ethos sent a final cancellation notice; get a payment in before December 28.",
 "Debra Franklin (Ethos/Banner): her policy is ready to issue once her first premium is paid; confirm the payment went through.",
-"Michael Lingo (Kansas City Life): his Signature Term Express 10 app was signed December 2; confirm it submitted and track underwriting.",
-"Frank Smith (Ethos/TruStage): his payment is still pending; call him and get it done before the app expires.",
+"Michael Lingo (Ethos): Ethos approved his Choice Term policy December 14; get it activated with his first payment, and check where his Kansas City Life app stands.",
+"Frank Smith (Ethos/TruStage): Ethos approved his policy December 14; call him and get the first payment made so it activates.",
 "Krissa Keith (Ethos/TruStage): check the portal and confirm her first payment posted.",
 "Trinity Lawrence (Ethos): check whether the EHR and APS have arrived.",
 "Winston Samuels (Ethos/TruStage): call him and get his payment completed.",
@@ -50,16 +50,15 @@ const TASKS=[
 "Armando Ortiz (Ethos/TruStage): his policy issued November 25; confirm his first premium was paid.",
 "Marcy Terry (Corebridge GIWL): confirm Mandy submitted her application.",
 "Track your metrics and key indicators: log today's dials, contacts, appointments, apps, and issued paid, and check your Meta campaign results and ad spend.",
-"Prep for and show up to all four mortgage protection appointments: Brian Luebbers, Andres Vargas, LuMari Harshaw, and Timothy Rooker.",
-"Make sure the 15 new Meta leads since yesterday morning got called (Ashlie or you), newest first: Corey Grame, Robert Groves, Lindsey Neal, James Blandin, David Wallar, Tony Hinton, Shannon Wilson, Edward Nussbaum, Aaron Miller, Julio Hernandez, Ken Dotson, Steve Stewart, Jim DuBois, Max Logsdon, and Camela Anderson-Jones.",
-"Fill today's open appointment slots from your callbacks and new leads.",
+"Make sure the 15 new Meta leads since yesterday morning got called (Ashlie or you), newest first: Gs Hanna, Louis Martinez, Rhonda Tipsword, Carla Duis, Sherman Hunter, Cathy Littrell, Robin Tirey, Wayne Berry Street, Michael Safstrom, Jennifer McClain, Jon Barrow, Katie Cofer, Patrice M Williams, Shannon Kelly, and Tommy McCellan-Bey.",
+"Your calendar has no client appointments today; book new ones from your callbacks and new leads.",
 "Get your 7:00 AM workout done.",
 "Tonight read 30 minutes, do your scorecard and gratitude, and lights out by 10:30."
 ];
 /* MY DAY: [start "HH:MM" 24h, end, title] — America/Denver, from Google Calendar */
-const CAL_DATE="2026-12-14";
-const CALENDAR=[["06:30", "06:50", "Connect with God"], ["06:50", "07:00", "Silence + plan most important task"], ["07:00", "08:00", "Workout"], ["08:30", "08:40", "PNCL morning production kickoff"], ["09:00", "09:15", "Issue Paid Huddle"], ["09:30", "10:00", "Brian Luebbers — mortgage protection insurance"], ["10:00", "10:30", "Andres Vargas — mortgage protection insurance"], ["12:00", "12:30", "LuMari Harshaw — mortgage protection insurance"], ["12:30", "13:30", "Lunch"], ["13:30", "14:30", "Policy follow-up"], ["14:30", "15:00", "Timothy Rooker — mortgage protection insurance"], ["21:30", "22:00", "Read 30 min"], ["22:00", "22:10", "Daily Excellence Scorecard + gratitude"], ["22:10", "22:30", "Wind down / lights out 10:30"]];
-const NOTES=["Priority #1: get every account to issued paid.", "Four mortgage protection appointments today: 9:30 AM, 10:00 AM, 12:00 PM, and 2:30 PM.", "Ethos locked your account over a $437.49 chargeback; settle it by about December 18.", "Barbara Green's Ethos policy lapsed December 10 for an unpaid first premium; call her."];
+const CAL_DATE="2026-12-15";
+const CALENDAR=[["06:30","06:50","Connect with God"],["06:50","07:00","Silence + plan most important task"],["07:00","08:00","Workout"],["08:30","08:40","PNCL morning production kickoff"],["09:00","09:15","Issue Paid Huddle"],["12:30","13:30","Lunch"],["13:30","14:30","Policy follow-up"],["21:30","22:00","Read 30 min"],["22:00","22:10","Daily Excellence Scorecard + gratitude"],["22:10","22:30","Wind down / lights out 10:30"]];
+const NOTES=["Priority #1: get every account to issued paid.","Ethos approved Frank Smith and Michael Lingo; get their first payments in to activate.","Corebridge needs Wendy Tomlinson's details verified within 20 days of December 14.","Ethos locked your account over a $437.49 chargeback; settle it by about December 18."];
 const LINKS=[["Foresters","https://www.foresters.com/"],["Mutual of Omaha (SPA)","https://producer.mutualofomaha.com/"],["Transamerica","https://secure.transamerica.com"],["Ethos","https://agents.ethoslife.com/"],["Kansas City Life","https://www.kclife.com/"],["Lead Supply","https://app.gohighlevel.com"],["Google Calendar","https://calendar.google.com"]];
 /* ===== end edit block ===== */
 </script>
