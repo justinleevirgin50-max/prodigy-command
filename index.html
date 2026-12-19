@@ -22,45 +22,27 @@ textarea{width:100%;min-height:90px;background:var(--bg);color:var(--t);border:1
 </style></head><body>
 <script>
 /* ===== EDIT DAILY: date, tasks, notifications ===== */
-const DAY="Friday, December 18, 2026", KEY="pc-2026-12-18";
+const DAY="Saturday, December 19, 2026", KEY="pc-2026-12-19";
 const TASKS=[
-"Check your calendar and note every appointment today so it gets a notification and reminder: no client appointments are booked yet; you have the 8:30 AM kickoff, 9:00 AM Issue Paid Huddle with Mandy, and 1:30 PM policy follow-up.",
-"THE MOST IMPORTANT THING TODAY: check every single account's status and find any action items. Goal: every account issued paid. 24 accounts need action below.",
-"Ethos debt: your Ethos account is locked over a $437.49 chargeback; email agents@getethos.com today to pay or set up a plan.",
-"Larry Pinette (Foresters): Foresters closed his case December 2; get the signed Life Amendment back so they reopen it.",
-"Mike Dunn (Foresters): Foresters closed his case December 8 for missing requirements; get his signed Life Amendment in so they reopen it.",
-"Wendy Tomlinson (Corebridge GIWL): verify her date of birth and address with SIGITeam within 20 days of December 14, and get her first draft authorized.",
-"Lee Leal (Transamerica): call him and correct the surgery answer on his application.",
-"Vance King: you closed him December 8; confirm which carrier you wrote him with and get his signature link sent.",
-"Kyna (Mutual of Omaha): use the identity verification photos Mandy emailed you to finish her case.",
-"Cara Mullins (Ethos/Ameritas): Ethos sent a final cancellation notice; get a payment in before December 28.",
-"Debra Franklin (Ethos/Banner): her policy is ready to issue once her first premium is paid; confirm the payment went through.",
-"Michael Lingo (Ethos): call him and get his first payment made so his approved Choice Term policy activates; check his Kansas City Life app too.",
-"Frank Smith (Ethos/TruStage): call him and get the first payment made so his approved policy activates.",
-"Krissa Keith (Ethos/TruStage): check the portal and confirm her first payment posted.",
-"Trinity Lawrence (Ethos): check whether the EHR and APS have arrived.",
-"Winston Samuels (Ethos/TruStage): call him and get his payment completed.",
-"Kathy Trujillo: follow up on the policy draft and get the next step done.",
-"Douglas Cooke (Ethos/TruStage): confirm his November 12 payment posted and the policy is paying.",
-"Raymond Pfountz (Ethos): call him and finish his application.",
-"Altraviez Haley: finish her application at the $25,000 for $115.93 a month you noted.",
-"Kimbley Boyd (Ethos): ask her to call her doctor's office to speed up the records Ethos ordered.",
-"Billy Reynolds (Ethos/TruStage): call him and walk him through his first payment.",
-"Armando Ortiz (Ethos/TruStage): his policy issued November 25; confirm his first premium was paid.",
-"Marcy Terry (Corebridge GIWL): confirm Mandy submitted her application.",
-"Gilbert Rosalez (InstaBrain): send the help desk email from your Everlife address to put his real email on the policy.",
-"Walter Sultan: his rewrite is still open; quote him with Combined, Americo, or InstaBrain and start the app.",
+"Check your calendar and note every appointment today so it gets a notification and reminder: no client appointments are booked; you have the 9:00 AM Issue Paid Huddle and a 12:30 PM workout.",
+"THE MOST IMPORTANT THING TODAY: check every single account's status and find any action items. Goal: every account issued paid. 23 accounts need action; the most urgent are below.",
+"Ethos debt: your Ethos account is locked over a $437.49 chargeback that was due about December 18; email agents@getethos.com to pay or set up a plan.",
+"Dale Harrison (Combined): confirm his banking is valid before his first draft on December 25.",
+"Cara Mullins (Ethos/Ameritas): get her payment updated before December 28 or the policy cancels.",
+"Wendy Tomlinson (Corebridge GIWL): verify her details with SIGITeam by about January 3 and get her draft authorized.",
+"Aaron Miller (Combined): confirm Greg finished his banking update and the draft is scheduled.",
+"Kathy Trujillo (Foresters): get her banking and finish the app.",
+"Altraviez Haley (Combined): check how Mandy's callback went and get her issue and first draft set.",
 "Track your metrics and key indicators: log today's dials, contacts, appointments, apps, and issued paid, and check your Meta campaign results and ad spend.",
-"Call your newest Meta lead, Ronald Dominguez (AZ), if you haven't reached him yet.",
-"Call Greg's hot FIs and book appointments: Clement Gogoa, George Johnson, Charles Goldman, and Bruce Conner.",
-"Decide how you'll respond to Brandon Allan's December 15 commission demand.",
-"Get your 7 AM workout done.",
+"Spend your morning time with God.",
+"Be fully present with your family today.",
+"Get your 12:30 PM workout done.",
 "Tonight read 30 minutes, do your scorecard and gratitude, and lights out by 10:30."
 ];
 /* MY DAY: [start "HH:MM" 24h, end, title] — America/Denver, from Google Calendar */
-const CAL_DATE="2026-12-18";
-const CALENDAR=[["06:30","06:50","Connect with God"],["06:50","07:00","Silence + plan most important task"],["07:00","08:00","Workout"],["08:30","08:40","PNCL morning production kickoff"],["09:00","09:15","Issue Paid Huddle"],["12:30","13:30","Lunch"],["13:30","14:30","Policy follow-up"],["21:30","22:00","Read 30 min"],["22:00","22:10","Daily Excellence Scorecard + gratitude"],["22:10","22:30","Wind down / lights out 10:30"]];
-const NOTES=["Priority #1: get every account to issued paid.","Ethos chargeback of $437.49 needs settling by about today, December 18.","Corebridge needs Wendy Tomlinson's details verified within 20 days of December 14.","Greg gave the same phone number for Bruce Conner and Clement Gogoa; confirm the right one."];
+const CAL_DATE="2026-12-19";
+const CALENDAR=[["06:30","06:50","Connect with God"],["06:50","07:00","Silence + plan most important task"],["09:00","09:15","Issue Paid Huddle"],["12:30","13:30","Workout"],["21:30","22:00","Read 30 min"],["22:00","22:10","Daily Excellence Scorecard + gratitude"],["22:10","22:30","Wind down / lights out 10:30"]];
+const NOTES=["Priority #1: get every account to issued paid.","Dale Harrison's first Combined draft is December 25.","Cara Mullins's Ethos policy cancels if no payment is in before December 28.","Corebridge needs Wendy Tomlinson verified by about January 3."];
 const LINKS=[["Foresters","https://www.foresters.com/"],["Mutual of Omaha (SPA)","https://producer.mutualofomaha.com/"],["Transamerica","https://secure.transamerica.com"],["Ethos","https://agents.ethoslife.com/"],["Kansas City Life","https://www.kclife.com/"],["Lead Supply","https://app.gohighlevel.com"],["Google Calendar","https://calendar.google.com"]];
 /* ===== end edit block ===== */
 </script>
