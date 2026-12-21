@@ -24,25 +24,28 @@ textarea{width:100%;min-height:90px;background:var(--bg);color:var(--t);border:1
 /* ===== EDIT DAILY: date, tasks, notifications ===== */
 const DAY="Monday, December 21, 2026", KEY="pc-2026-12-21";
 const TASKS=[
-"Check your calendar and note every appointment today so it gets a notification and reminder: no client appointments are booked; you have the 8:30 AM PNCL kickoff, the 9:00 AM Issue Paid Huddle, and 1:30 PM policy follow-up.",
-"THE MOST IMPORTANT THING TODAY: check every single account's status and find any action items. Goal: every account issued paid. 23 accounts need action; the most urgent are below.",
-"Ethos debt: your Ethos account is locked over a $437.49 chargeback that was due about December 18; email agents@getethos.com to pay or set up a plan.",
-"Dale Harrison (Combined): confirm his banking is valid before his first draft on December 25.",
-"Cara Mullins (Ethos/Ameritas): get her payment updated before December 28 or the policy cancels.",
-"Wendy Tomlinson (Corebridge GIWL): verify her details with SIGITeam by about January 3 and get her draft authorized.",
-"Aaron Miller (Combined): confirm Greg finished his banking update and the draft is scheduled.",
-"Kathy Trujillo (Foresters): get her banking and finish the app.",
-"Altraviez Haley (Combined): check how Mandy's callback went and get her issue and first draft set.",
-"Track your metrics and key indicators: log today's dials, contacts, appointments, apps, and issued paid, and check your Meta campaign results and ad spend.",
-"No new Meta leads since December 16: check the campaign is delivering and fix it if not.",
-"Use 1:30 PM policy follow-up to work the rest of the open accounts, oldest first.",
-"Tonight read 30 minutes, do your scorecard and gratitude, and lights out by 10:30."
+"PRIORITY #1 — ISSUED PAID: Open <a href=\"https://docs.google.com/spreadsheets/d/1ShwyK527sXebprIgJYJW3EmzT6Mg2puhxJBS56OPNVM/edit?gid=0#gid=0\" target=\"_blank\" rel=\"noopener\">Prodigy Finish Line</a> and clear every pending account to issued paid, starting with the urgent cases below.",
+"Dale Harrison (Combined, $1,314 AP): confirm his banking is valid before his first draft on Dec 25 so it clears.",
+"Cara Mullins (Ethos/Ameritas): get her payment info updated before Dec 28 or the policy cancels.",
+"Wendy Tomlinson (Corebridge GIWL, $1,849 AP): get her draft authorized and send verification to SIGITeam before ~Jan 3 to prevent a chargeback.",
+"Ethos account lock: email agents@getethos.com (\"Rolled Up Debt Request\") to pay or set up a plan on the $437.49 chargeback so you can manage Ethos policies.",
+"Aaron Miller (Combined, $1,856 AP, issued 12/15): confirm Greg finished updating his account and routing and the first draft is scheduled.",
+"Kathy Trujillo (Foresters, $2,318 AP, immediate attention): get her banking and finish the application.",
+"Michael Lingo (KCL, $4,080 AP, pending premium): call Kansas City Life to confirm whether his first draft posted.",
+"Altraviez Haley (Combined, $1,284 AP): check on Combined's callback and get routing and account updated for first draft.",
+"Jamie Whitebird (Combined, $1,142 AP, issued 12/18): confirm carrier and lock in her first draft date.",
+"Gary Jerniean (Corebridge, $2,230 AP): check what missing info Corebridge needs and submit it.",
+"Dan Fuchs (Foresters, $2,179 AP): talk with his wife to finalize and move to issued paid.",
+"Ray Pfountz (AHL/Corebridge, $2,139 AP): confirm which apps are open and follow up to get paid.",
+"Mary Bell (Foresters, $2,646 AP): re-quote $100K under $350/mo with Combined, Americo, or InstaBrain, or close it out.",
+"Work remaining Finish Line pending cases (Terrie Ray, Mike Dunn, Larry Pinette, Jeffrey Mullins, Walter Sultan, Judy Maki, Billy Reynolds) during 1:30 PM policy follow-up.",
+"Today's schedule & metrics: no client appointments booked (8:30 AM kickoff, 9:00 AM Issue Paid Huddle, 1:30 PM policy follow-up); log dials, contacts, apps, and issued paid."
 ];
 /* MY DAY: [start "HH:MM" 24h, end, title] — America/Denver, from Google Calendar */
 const CAL_DATE="2026-12-21";
 const CALENDAR=[["06:30","06:50","Connect with God"],["06:50","07:00","Silence + plan most important task"],["07:00","08:00","Workout"],["08:30","08:40","PNCL morning production kickoff"],["09:00","09:15","Issue Paid Huddle"],["12:30","13:30","Lunch"],["13:30","14:30","Policy follow-up"],["21:30","22:00","Read 30 min"],["22:00","22:10","Daily Excellence Scorecard + gratitude"],["22:10","22:30","Wind down / lights out 10:30"]];
-const NOTES=["Priority #1: get every account to issued paid.","Dale Harrison's first Combined draft is December 25.","Cara Mullins's Ethos policy cancels if no payment is in before December 28.","Corebridge needs Wendy Tomlinson verified by about January 3."];
-const LINKS=[["Foresters","https://www.foresters.com/"],["Mutual of Omaha (SPA)","https://producer.mutualofomaha.com/"],["Transamerica","https://secure.transamerica.com"],["Ethos","https://agents.ethoslife.com/"],["Kansas City Life","https://www.kclife.com/"],["Lead Supply","https://app.gohighlevel.com"],["Google Calendar","https://calendar.google.com"]];
+const NOTES=["PRIORITY #1: Get every submitted account to ISSUED PAID.","Dale Harrison's first Combined draft is December 25.","Cara Mullins's Ethos policy cancels if no payment is in before December 28.","Wendy Tomlinson's Corebridge verification is due by about January 3."];
+const LINKS=[["Prodigy Finish Line","https://docs.google.com/spreadsheets/d/1ShwyK527sXebprIgJYJW3EmzT6Mg2puhxJBS56OPNVM/edit?gid=0#gid=0"],["Foresters","https://www.foresters.com/"],["Mutual of Omaha (SPA)","https://producer.mutualofomaha.com/"],["Transamerica","https://secure.transamerica.com"],["Ethos","https://agents.ethoslife.com/"],["Kansas City Life","https://www.kclife.com/"],["Lead Supply","https://app.gohighlevel.com"],["Google Calendar","https://calendar.google.com"]];
 /* ===== end edit block ===== */
 </script>
 <div class="wrap">
@@ -53,7 +56,7 @@ const LINKS=[["Foresters","https://www.foresters.com/"],["Mutual of Omaha (SPA)"
 <details><summary>All tasks</summary><div class="in" id="all"></div></details>
 <details><summary>My day</summary><div class="in"><div id="cal"></div><a class="go" style="background:var(--l);color:var(--t)" href="https://calendar.google.com/calendar/u/0/r/day/2026/11/22" target="_blank" rel="noopener">Open Google Calendar ↗</a></div></details>
 <details><summary>Notes</summary><div class="in" id="notes"></div></details>
-<details><summary>Quick links</summary><div class="in"><div class="links" id="links"></div></div></details>
+<details open><summary>Quick links</summary><div class="in"><div class="links" id="links"></div></div></details>
 <details id="talk"><summary>Talk to George</summary><div class="in">
 <div class="hint" style="margin-top:0">This page can't chat live. It copies your note, then opens George in the Grok Bot app so you can paste and send.</div>
 <textarea id="gmsg" placeholder="Type your update or question..."></textarea>
