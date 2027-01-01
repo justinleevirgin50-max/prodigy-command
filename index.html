@@ -34,25 +34,26 @@ textarea{width:100%;min-height:90px;background:var(--bg);color:var(--t);border:1
 </style></head><body>
 <script>
 /* ===== EDIT DAILY: date, tasks, notifications ===== */
-const DAY="Thursday, December 31, 2026", KEY="pc-2026-12-31";
+const DAY="Friday, January 1, 2027", KEY="pc-2027-01-01";
 const TASKS=[
 "PRIORITY #1 — ISSUED PAID: Open <a href=\"https://docs.google.com/spreadsheets/d/1ShwyK527sXebprIgJYJW3EmzT6Mg2puhxJBS56OPNVM/edit?gid=0#gid=0\" target=\"_blank\" rel=\"noopener\">Prodigy Finish Line</a> and clear every pending account to issued paid, starting with the urgent cases below.",
-"Cara Mullins (Ethos): call Ethos (415-915-0665) to confirm her policy survived the Dec 28 payment deadline; if it lapsed, call her to reinstate or rewrite.",
-"Wendy Tomlinson (Corebridge, $1,849 AP): reach her, get her draft authorized, and send verification to SIGITeam before ~Jan 3.",
-"Dale Harrison (Combined, $1,314 AP): call Combined to confirm his Dec 25 first draft posted.",
-"Michael Lingo (KCL, $4,080 AP, pending premium): call Kansas City Life to confirm his first draft posted.",
+"Cara Mullins (Ethos): check the Ethos agent portal to see if her policy survived the Dec 28 payment deadline; if it lapsed, call her to reinstate or rewrite.",
+"Wendy Tomlinson (Corebridge, $1,849 AP): reach her today, get her draft authorized, and send verification to SIGITeam before ~Jan 3.",
+"Michael Lingo (KCL, $4,080 AP, pending premium): check Kansas City Life for his first draft; call them Monday if it hasn't posted.",
+"Dale Harrison (Combined, $1,314 AP): confirm his Dec 25 first draft posted; call Combined Monday if you can't see it.",
 "Tara Jolly (InstaBrain, $834.48 AP, sold 12/22): check your InstaBrain portal for her status and lock in her first draft.",
 "Aaron Miller (Combined, $1,856 AP, issued 12/15): confirm his account and routing are updated and the first draft is scheduled.",
 "Harold Ping (Combined, $1,230 AP, issued 12/11): confirm his first draft posted so the rewrite shows issued paid.",
 "Altraviez Haley (Combined, $1,284 AP): follow up with Combined and update his routing and account for the first draft.",
 "Work the rest at 1:30 PM Policy follow-up: Frank Smith (Ethos UW), Jamie Whitebird, Jeffrey Mullins, Kyna Glasko.",
-"Calendar: 8:30 AM PNCL kickoff, 9:00 AM Issue Paid Huddle, 12:30 PM lunch + workout (boys day), 1:30 PM Policy follow-up.",
+"Calendar: 6:30 AM Connect with God, 7:00 AM workout, 8:30 AM PNCL kickoff, 9:00 AM Issue Paid Huddle, 12:30 PM lunch, 1:30 PM Policy follow-up.",
+"New Year's Day: after the business block, give the rest of the day to faith, family, and health.",
 "Metrics: log today's dials, contacts, appointments, apps, and issued paid."
 ];
 /* MY DAY: [start "HH:MM" 24h, end, title] — America/Denver, from Google Calendar */
-const CAL_DATE="2026-12-31";
-const CALENDAR=[["06:30","06:50","Connect with God"],["06:50","07:00","Silence + plan most important task"],["08:30","08:40","PNCL morning production kickoff"],["09:00","09:15","Issue Paid Huddle"],["12:30","13:30","Lunch"],["12:30","13:30","Workout"],["13:30","14:30","Policy follow-up"],["21:30","22:00","Read 30 min"],["22:00","22:10","Daily Excellence Scorecard + gratitude"],["22:10","22:30","Wind down / lights out 10:30"]];
-const NOTES=["Priority #1: get every account to issued paid.","Cara Mullins's Ethos payment deadline passed Dec 28 — confirm her policy status before the holiday.","Wendy Tomlinson's draft verification is due to SIGITeam by about January 3.","CICA's office is closed tomorrow (New Year's Day) — make carrier calls today."];
+const CAL_DATE="2027-01-01";
+const CALENDAR=[["06:30","06:50","Connect with God"],["06:50","07:00","Silence + plan most important task"],["07:00","08:00","Workout"],["08:30","08:40","PNCL morning production kickoff"],["09:00","09:15","Issue Paid Huddle"],["12:30","13:30","Lunch"],["13:30","14:30","Policy follow-up"],["21:30","22:00","Read 30 min"],["22:00","22:10","Daily Excellence Scorecard + gratitude"],["22:10","22:30","Wind down / lights out 10:30"]];
+const NOTES=["Priority #1: get every account to issued paid.","New Year's Day: carrier offices may be closed (CICA is) — use portals today and make carrier calls Monday, Jan 4.","Wendy Tomlinson's draft verification is due to SIGITeam by about January 3.","Your email to Register@fidelitylife.org (InstaBrain) hasn't delivered yet — Gmail is still retrying."];
 const LINKS=[["Prodigy Finish Line","https://docs.google.com/spreadsheets/d/1ShwyK527sXebprIgJYJW3EmzT6Mg2puhxJBS56OPNVM/edit?gid=0#gid=0"],["Foresters","https://www.foresters.com/"],["Mutual of Omaha (SPA)","https://producer.mutualofomaha.com/"],["Transamerica","https://secure.transamerica.com"],["Ethos","https://agents.ethoslife.com/"],["Kansas City Life","https://www.kclife.com/"],["Lead Supply","https://app.gohighlevel.com"],["Google Calendar","https://calendar.google.com"]];
 /* ===== end edit block ===== */
 </script>
